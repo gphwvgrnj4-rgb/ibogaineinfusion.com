@@ -2781,7 +2781,7 @@ Ibogaine is **Schedule I** under U.S. federal law (21 CFR 1308.11) and is **not 
 
 ## Next steps
 
-If you are unsure whether medical criteria might exclude you, that uncertainty is a reason for a **screening consult**—not a reason to skip screening. Start with /safety-and-screening, then /apply. FAQ: /faq.
+If you are in your 50s or older, see [IV ibogaine after 50: age and screening](/blog/iv-ibogaine-after-50-age-screening) for how age changes the work-up. If you are unsure whether medical criteria might exclude you, that uncertainty is a reason for a **screening consult**—not a reason to skip screening. Start with /safety-and-screening, then /apply. FAQ: /faq.
 
 ## More questions
 
@@ -9520,7 +9520,7 @@ Opioid withdrawal panic can pressure families to override a cardiologist’s no.
 
 ## Next steps
 
-If you have a heart-history question, start with screening education—not deposits. Review /safety-and-screening, then request a **confidential screening consult** via /apply only with the understanding that cardiac findings may mean **no**. That refusal is ethical care.
+Heart questions often come with age; [IV ibogaine after 50](/blog/iv-ibogaine-after-50-age-screening) explains what screening asks older adults. If you have a heart-history question, start with screening education—not deposits. Review /safety-and-screening, then request a **confidential screening consult** via /apply only with the understanding that cardiac findings may mean **no**. That refusal is ethical care.
 
 
 ## FAQ
@@ -17174,6 +17174,96 @@ This is educational content, not medical or legal advice and not a promise of an
 ## Next step
 
 Read [safety and screening](/safety-and-screening) to see what the medical work-up involves, then [apply confidentially](/apply).
+`,
+  },
+  {
+    slug: "iv-ibogaine-after-50-age-screening",
+    title: "IV Ibogaine After 50: Age, Heart Health and What Screening Asks",
+    description:
+      "Considering IV ibogaine in your 50s, 60s or later? How age, heart health, medicines and recovery shape physician screening, and the limits of the evidence. Not approved.",
+    date: "2026-12-15",
+    readTime: "6 min",
+    content: `
+## Quick answer
+
+Age by itself does not decide whether someone can be considered for IV ibogaine. What changes after 50 is the screening picture: heart rhythm, blood pressure, kidney and liver function, and the number of daily medicines all tend to matter more, and a physician weighs them together. Most published ibogaine research used oral ibogaine in small groups, there are no controlled trials of psychoactive IV ibogaine, and ibogaine is not approved for any indication.
+
+## Definition
+
+**Definition:** This guide explains how age is handled when someone in their 50s, 60s or older asks about **IV ibogaine infusion**, meaning intravenous psychoactive ibogaine given under physician supervision with continuous cardiac monitoring. Ibogaine Infusion is a clinic dedicated exclusively to IV ibogaine therapy, with waitlist intake in **Mexico** and **Gabon**. **Evidence gap:** Most published ibogaine research used **oral** ibogaine, and there are no controlled trials of psychoactive IV ibogaine. Ibogaine can prolong the QTc interval. It is Schedule I in the United States and is not approved for any indication.
+
+## Why people over 50 ask about ibogaine
+
+Many people who ask about ibogaine are not in their twenties. Some have taken prescription opioids for years after an injury or surgery. Some have a long history with alcohol, or have been on methadone or buprenorphine for a decade and want to know whether another path exists. Others are parents or partners looking into options for someone they love.
+
+Those are reasonable questions. They also come with a different medical background than a younger person's, and an honest screening has to reflect that. For pain-related opioid use, see [IV ibogaine, chronic pain and prescription opioids](/blog/iv-ibogaine-chronic-pain-prescription-opioids).
+
+## What the evidence does and does not tell older adults
+
+Published human reports on ibogaine are mostly small, open-label and observational, and nearly all of them describe oral dosing. They were not designed to show how risk changes with age, so we cannot give you an age-specific safety figure. Anyone who quotes one should be able to show where it comes from.
+
+IV dosing is the route our programs focus on: the psychoactive dose goes into a vein under monitoring rather than being swallowed. You can read what that means in [what IV ibogaine infusion is](/what-is-ibogaine-infusion) and in the [IV vs oral comparison](/iv-vs-oral). A monitored route is not evidence that ibogaine is safer for an older heart. It is a way of delivering and watching a drug that still carries real cardiac risk.
+
+## Questions a physician asks when you are over 50
+
+Expect the screening to go into detail. These questions protect you; they are not a sales filter:
+
+- **Heart history:** prior ECGs, palpitations, fainting, chest pain, heart attack, stents, heart failure, valve problems, and any family history of sudden death
+- **Blood pressure and circulation:** how well blood pressure is controlled, and any history of stroke or mini-stroke
+- **Kidney and liver function:** recent blood tests, because these organs handle many medicines and affect electrolytes
+- **Every medicine and supplement:** prescriptions, over-the-counter products and herbs, including blood pressure, heart rhythm, diabetes, sleep, pain and psychiatric medicines
+- **Substance use:** alcohol, opioids, benzodiazepines and stimulants, how much, how often and how recently
+- **Other conditions:** diabetes, lung disease, sleep apnea, seizures, and anything that affects balance or mobility
+
+Bring records rather than relying on memory. [Preparing for ibogaine screening](/blog/preparing-for-ibogaine-screening) lists what to gather.
+
+## Why the heart is the center of an older adult's screening
+
+Ibogaine can prolong the QTc interval and has been associated with serious cardiac events, including deaths. Many heart conditions become more common with age, and so do medicines that also affect heart rhythm. That combination is why age makes the cardiac work-up more careful, not less.
+
+Screening includes a 12-lead ECG, electrolytes such as potassium and magnesium, and a full medication review. A physician may ask for more cardiac testing or for notes from your cardiologist. If treatment is offered, it would involve continuous telemetry with staff trained to respond to an arrhythmia. The medical work-up is described on [safety and screening](/safety-and-screening), and specific heart questions are covered in [ibogaine and pre-existing heart conditions](/blog/ibogaine-pre-existing-heart-conditions).
+
+## Polypharmacy: why your medication list matters
+
+People over 50 often take several daily medicines. Some prolong the QTc interval on their own. Others change how the liver processes ibogaine, which can raise or lower drug levels. A physician reviews each item for QTc effects and interactions; [ibogaine, drug interactions and QTc](/blog/ibogaine-drug-interactions-qtc) explains the main cautions, and [ibogaine and CYP2D6 metabolism](/blog/ibogaine-cyp2d6-metabolism) covers the liver enzyme involved.
+
+**Do not stop or change any prescribed medicine to prepare.** Stopping a blood pressure, heart rhythm, blood thinner or psychiatric medicine abruptly can be dangerous in its own right. Any medication change happens under medical supervision, never on your own, and a physician decides whether and how it is done.
+
+## Recovery, travel and support at home
+
+Recovery after an intense psychoactive experience can take longer when you are older, and long-distance travel adds its own strain. Ask how long you would stay under observation, how fatigue and balance are handled, and what has to happen before you fly. [Flying home after ibogaine](/blog/flying-home-after-ibogaine) covers the journey back, and [aftercare and integration](/blog/ibogaine-aftercare-integration) covers the weeks after.
+
+A sensible plan includes a named doctor at home who knows what you are doing, someone who can travel with you or meet you, and follow-up for heart or medication questions once you return.
+
+## Who may not be a candidate right now
+
+Screening can end in "not a candidate," and that is a safety outcome, not a judgment. Common reasons include significant QTc prolongation or other cardiac findings, unstable heart disease, medicine combinations that cannot be safely managed, uncontrolled medical conditions, or no realistic aftercare. Sometimes the answer is "not yet" while another condition is stabilized. Broader exclusions are listed in [ibogaine contraindications](/blog/ibogaine-contraindications).
+
+## How to join the waitlist
+
+If you are over 50 and want a physician to look at your situation when intake opens, [join the waitlist](/apply). We will contact you when screening opens. A physician reviews your history before any treatment is discussed, and you can name Mexico or Gabon as your preferred intake location.
+
+## FAQ
+
+### Is there an age limit for IV ibogaine?
+There is no single age cutoff that decides it. A physician weighs heart health, other conditions, medicines and support at home together. Age tends to make the cardiac and medication review more detailed, and some findings that are more common later in life can lead to a no.
+
+### Is IV ibogaine safer than oral ibogaine for older adults?
+There is no controlled evidence showing that. Most research used oral ibogaine, and there are no controlled trials of psychoactive IV ibogaine. IV dosing allows a monitored infusion, but ibogaine still carries QTc and cardiac risk at any age.
+
+### Should I stop my heart or blood pressure medicine before screening?
+No. Do not stop or change any prescribed medicine on your own. Medication changes happen under medical supervision, and a physician decides what is appropriate for you.
+
+### What tests should I expect if I am over 50?
+Expect a 12-lead ECG, blood tests including electrolytes, and a full medication review. Depending on your history, a physician may ask for more cardiac testing or records from your cardiologist before any treatment is discussed.
+
+## Medical disclaimer
+
+This is educational content, not medical or legal advice and not a promise of any outcome. Ibogaine can prolong the QTc interval and has been associated with serious cardiac events, including torsades de pointes and death. Most published research used oral ibogaine, and there are no controlled trials of psychoactive IV ibogaine. Ibogaine is Schedule I in the United States and is not approved for any indication. Our IV ibogaine programs at our Mexico and Gabon intake locations are not approved U.S. clinics. Never change prescribed medicines without medical supervision.
+
+## Next step
+
+Read [safety and screening](/safety-and-screening) to see what the medical work-up involves, then [join the waitlist](/apply).
 `,
   },
 ];
