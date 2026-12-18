@@ -1452,7 +1452,7 @@ Ibogaine is **Schedule I** in the United States (21 CFR 1308.11) and **not appro
 
 ## Next steps
 
-Download this page’s checklist mindset into your consult notes, then request a **confidential screening consult** if you want to discuss whether medical criteria may fit. Always pair commercial interest with /safety-and-screening. Next step: /apply. Cost context: /blog/cost-of-ibogaine-treatment.
+Because an ECG is interpreted alongside electrolytes and organ function, see [IV ibogaine blood tests and lab work](/blog/iv-ibogaine-blood-tests-lab-work) for what pre-infusion labs typically check. Download this page’s checklist mindset into your consult notes, then request a **confidential screening consult** if you want to discuss whether medical criteria may fit. Always pair commercial interest with /safety-and-screening. Next step: /apply. Cost context: /blog/cost-of-ibogaine-treatment.
 
 ## FAQ
 
@@ -6713,7 +6713,7 @@ If you see these, slow down and reread /blog/ibogaine-luxury-retreat-red-flags a
 
 ## Next steps
 
-Gather records first. Read /safety-and-screening, then request a confidential screening consult via /apply.
+Gather records first. For a breakdown of the specific blood panels screening teams review, see [IV ibogaine blood tests and lab work](/blog/iv-ibogaine-blood-tests-lab-work). Read /safety-and-screening, then request a confidential screening consult via /apply.
 
 
 ## More questions
@@ -17264,6 +17264,100 @@ This is educational content, not medical or legal advice and not a promise of an
 ## Next step
 
 Read [safety and screening](/safety-and-screening) to see what the medical work-up involves, then [join the waitlist](/apply).
+`,
+  },
+  {
+    slug: "iv-ibogaine-blood-tests-lab-work",
+    title: "IV Ibogaine Blood Tests and Lab Work: What Screening Checks Before Infusion",
+    description:
+      "What blood tests and lab work are checked before IV ibogaine infusion? Electrolytes, liver, kidney, blood counts, timing and why abnormal labs can pause treatment.",
+    date: "2026-12-18",
+    readTime: "6 min",
+    content: `
+## Quick answer
+
+Before an **IV ibogaine infusion**, a physician reviews recent blood tests alongside a 12-lead ECG and a complete medication list. Core lab work checks electrolytes—especially potassium, magnesium and calcium—plus liver enzymes, kidney function, a complete blood count and, when relevant, a pregnancy test and urine toxicology screen. Abnormal results can delay or stop treatment until a physician determines whether the risk can be managed safely. Most published ibogaine research used oral ibogaine, there are no controlled trials of psychoactive IV ibogaine, and ibogaine is Schedule I in the United States and not approved for any indication.
+
+## Definition
+
+**Definition:** Pre-infusion lab work for **IV ibogaine infusion**—intravenous psychoactive ibogaine under physician supervision with continuous cardiac monitoring—evaluates electrolyte stability, organ metabolism and medical risk before any infusion is scheduled. Ibogaine Infusion is a clinic dedicated exclusively to IV ibogaine therapy, with waitlist intake in **Mexico** and **Gabon**. **Evidence gap:** Most published human studies describe **oral** ibogaine, often with supportive IV magnesium, and there are no controlled trials of psychoactive IV ibogaine. Ibogaine can prolong the QTc interval and is not approved for any indication.
+
+## Why blood tests matter as much as the ECG
+
+People reading about [what IV ibogaine infusion involves](/what-is-ibogaine-infusion) usually hear about the ECG right away, because ibogaine can prolong the QTc interval and has been linked to serious arrhythmias, including torsades de pointes and death. A heart tracing, however, cannot be read in isolation.
+
+Heart muscle relies on dissolved minerals in the blood to keep its rhythm stable. A borderline QTc interval carries a very different meaning when potassium and magnesium are low than when electrolytes sit in range. Ibogaine is also metabolized in the liver into noribogaine; impaired liver or kidney function can alter how long both stay active. That is why [safety and screening](/safety-and-screening) pairs blood work with cardiac testing rather than treating either step as optional.
+
+## The core blood panels screening typically reviews
+
+Exact orders depend on the physician and each person's history, yet pre-infusion screening usually centers on five core areas.
+
+### 1. Electrolytes (potassium, magnesium and calcium)
+
+Low potassium (hypokalemia) and low magnesium (hypomagnesemia) amplify QTc prolongation and arrhythmia risk. Dehydration, vomiting, diarrhea, alcohol use, poor nutrition and diuretics can deplete electrolytes quietly before symptoms appear.
+
+Checking serum potassium, magnesium and calcium before travel—and rechecking them on site prior to an infusion—helps catch deficits early. Supportive IV electrolytes may be used during care, as explained in [IV vs oral ibogaine](/iv-vs-oral), yet supportive drips never replace baseline lab verification or continuous telemetry.
+
+### 2. Liver function panel
+
+Ibogaine is processed primarily in the liver, including through CYP2D6, into noribogaine. A hepatic panel—AST, ALT, alkaline phosphatase, bilirubin and albumin—gives the physician an initial view of liver stress or disease. Alcohol use, viral hepatitis, fatty liver disease or hepatotoxic drugs can elevate enzymes. Mild elevations may prompt repeat testing or a hold; severe liver dysfunction can be a reason to decline treatment.
+
+### 3. Kidney function (creatinine, BUN and eGFR)
+
+A metabolic panel checks BUN, creatinine and estimated glomerular filtration rate (eGFR). Kidney function matters for fluid balance, electrolyte regulation and physiological resilience during a monitored infusion and recovery window.
+
+### 4. Complete blood count (CBC)
+
+A CBC checks red blood cells, hemoglobin, white blood cells and platelets. Significant anemia reduces oxygen delivery to the heart and brain. Elevated white blood cells can signal an active infection needing standard care before any elective infusion is considered. Low platelets can point toward liver disease or bleeding risk.
+
+### 5. Targeted tests based on individual history
+
+Depending on the patient, a physician may add:
+
+- **Pregnancy test (hCG)** for anyone who could be pregnant, as ibogaine is contraindicated in pregnancy.
+- **Urine toxicology screen** to confirm which substances are present, especially with fentanyl analogues, long-acting opioids, benzodiazepines or adulterants.
+- **Thyroid panel (TSH)**, **hemoglobin A1c**, or **coagulation markers** when age or history warrant them.
+- **Additional cardiac testing** if the ECG or history raises questions blood work cannot resolve.
+
+## Timing: labs before travel vs labs on arrival
+
+Blood work from a physical months ago is rarely recent enough. Electrolytes, hydration, liver enzymes and substance exposure shift within days or weeks.
+
+Recent baseline labs during remote screening help flag clear barriers before anyone books travel. Even then, remote labs are not a final green light: medical programs repeat key labs—especially electrolytes and, when appropriate, a fresh ECG and toxicology check—after arrival and close to the planned infusion. If a program skips blood work or demands a nonrefundable deposit before reviewing labs and an ECG, treat that as a warning sign.
+
+## What happens if your lab results are abnormal?
+
+An abnormal value is screening doing its job. Depending on the finding, a physician may repeat the panel to verify it, ask you to address anemia, infection or low electrolytes with your home doctor, or decline treatment when organ dysfunction or cardiac risk makes the answer no.
+
+If a prescribed medicine affects electrolytes or liver markers, medication changes happen under medical supervision with the prescribing clinician. Never stop diuretics, heart drugs, psychiatric medicines or opioid-dependence medications on your own to try to pass a lab test.
+
+## Honest limits of what labs can and cannot prove
+
+Normal blood work is necessary diligence, yet it does not make IV ibogaine risk-free. Most published clinical reports on ibogaine—including QTc prolongation and cardiac adverse events—involve oral ibogaine, and there are no controlled trials of psychoactive IV ibogaine establishing safety cutoffs for specific lab values. Even with normal labs and a normal resting ECG, ibogaine carries cardiac risk and requires continuous telemetry, physician oversight and emergency readiness.
+
+If you are weighing whether medical screening makes sense for you, you can [join the waitlist](/apply) to be notified when physician-screened intake opens at our Mexico and Gabon locations. Joining is not admission or medical clearance.
+
+## FAQ
+
+### What blood tests are usually required before IV ibogaine?
+Physicians typically review a comprehensive metabolic panel (potassium and other electrolytes, liver enzymes and kidney function), serum magnesium and calcium, and a complete blood count. Depending on your history, screening may also include a pregnancy test, urine toxicology screen or thyroid panel.
+
+### Why are potassium and magnesium checked so closely before ibogaine?
+Ibogaine can prolong the heart's QTc interval, and low potassium or low magnesium raises the risk of dangerous heart rhythms. Checking these levels before travel and again prior to an infusion helps a physician spot deficits before ibogaine is considered.
+
+### Can I order my own blood tests and skip physician review?
+No. Recent results from your doctor or a licensed lab can help start the conversation, yet a physician decides which tests are needed, how recent they must be and whether repeat labs on site are required.
+
+### Should I stop my prescriptions if I worry they will affect my screening labs?
+No. Do not stop or change any prescribed medicine on your own. Medication changes happen under medical supervision, and stopping prescriptions abruptly can create serious medical risk.
+
+## Medical disclaimer
+
+This is educational content, not medical or legal advice and not a promise of any outcome. Ibogaine can prolong the QTc interval and has been associated with serious cardiac events, including torsades de pointes and death. Most published research used oral ibogaine, and there are no controlled trials of psychoactive IV ibogaine. Ibogaine is Schedule I in the United States and is not approved for any indication. Our IV ibogaine programs at our Mexico and Gabon intake locations are not approved U.S. clinics. Never change prescribed medicines without medical supervision.
+
+## Next step
+
+Review [safety and screening](/safety-and-screening) to see how lab work fits alongside ECG and medication review, then [join the waitlist](/apply).
 `,
   },
 ];
